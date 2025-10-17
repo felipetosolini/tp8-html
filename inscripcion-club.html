@@ -1,0 +1,77 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ficha de inscripción a club deportivo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Ficha de inscripción a club deportivo</h1>
+    
+  </div>
+</header>
+<main class="container">
+  <form class="card" action="#" method="post">
+    <fieldset>
+      <legend>Datos personales</legend>
+      <label>Nombre y apellido</label>
+      <input type="text" name="nombre" required>
+      <label>DNI</label>
+      <input type="text" name="dni" required>
+      <label>Fecha de nacimiento</label>
+      <input type="date" name="nacimiento" required>
+      <label>Email</label>
+      <input type="email" name="email" required>
+      <label>Teléfono</label>
+      <input type="text" name="telefono">
+      <label>Domicilio</label>
+      <input type="text" name="domicilio">
+    </fieldset>
+
+    <fieldset>
+      <legend>Salud</legend>
+      <label>Obra social / Prepaga</label>
+      <input type="text" name="obra_social">
+      <label>¿Padece alguna condición médica?</label>
+      <textarea name="condiciones" rows="3" placeholder="Ej: asma, hipertensión, alergias"></textarea>
+      <label>¿Toma medicación?</label>
+      <textarea name="medicacion" rows="2"></textarea>
+      <label>Contacto de emergencia</label>
+      <input type="text" name="emergencia">
+    </fieldset>
+
+    <fieldset>
+      <legend>Antecedentes deportivos</legend>
+      <label>Deportes practicados</label>
+      <input type="text" name="deportes_previos" placeholder="Ej: fútbol, natación, tenis">
+      <label>Nivel</label>
+      <select name="nivel">
+        <option>Inicial</option>
+        <option>Intermedio</option>
+        <option>Avanzado</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Servicios/Deportes de interés</legend>
+      <label><input type="checkbox" name="servicios" value="gimnasio"> Gimnasio</label>
+      <label><input type="checkbox" name="servicios" value="natacion"> Natación</label>
+      <label><input type="checkbox" name="servicios" value="futbol"> Fútbol</label>
+      <label><input type="checkbox" name="servicios" value="tenis"> Tenis</label>
+      <label><input type="checkbox" name="servicios" value="crossfit"> CrossFit</label>
+      <label><input type="checkbox" name="servicios" value="yoga"> Yoga</label>
+    </fieldset>
+
+    <div style="margin-top:12px;">
+      <button type="submit">Enviar inscripción</button>
+    </div>
+  </form>
+
+  <p style="margin-top:8px;"><a href="index.html">Volver al índice</a></p>
+</main>
+</body>
+</html>
